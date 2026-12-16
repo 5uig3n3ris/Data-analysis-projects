@@ -4,10 +4,10 @@ End-to-end analyses in Python, from data audit to model evaluation and limitatio
 
 ## Projects
 
-| Project | Question | Headline result |
-|---|---|---|
-| [Liquidity stress](https://www.kaggle.com/code/significant00level/liquidity-stress-analysis) | Will a mobile money customer face liquidity stress in the next 30 days? | ROC AUC 0.91 on a holdout set |
-| [Climate-sensitive mortality](https://www.kaggle.com/code/significant00level/climate-mortality) | Was a death classed as climate-sensitive? | ROC AUC about 0.83 on unseen villages |
+| Project | Question | Headline result |live link |
+|---|---|---|---|
+| [Liquidity stress](liquidity_stress/) | Will a mobile money customer face liquidity stress in the next 30 days? | ROC AUC 0.91 on a holdout set | [link](https://www.kaggle.com/code/significant00level/liquidity-stress-analysis)
+| [Climate mortality](climate_mortality) | Was a death classed as climate-sensitive? | ROC AUC about 0.83 on unseen villages | [link](https://www.kaggle.com/code/significant00level/climate-mortality)
 
 ## Approach
 

@@ -1,3 +1,5 @@
+[![GitHub issues](https://img.shields.io/github/issues/5uig3n3ris/Data-analysis-projects)](https://github.com/5uig3n3ris/Data-analysis-projects/issues) [![GitHub stars](https://img.shields.io/github/stars/5uig3n3ris/Data-analysis-projects?style=social)](https://github.com/5uig3n3ris/Data-analysis-projects/stargazers) [![GitHub forks](https://img.shields.io/github/forks/5uig3n3ris/Data-analysis-projects?style=social)](https://github.com/5uig3n3ris/Data-analysis-projects/network/members)
+
 # Data Analysis Projects
 
 End-to-end analyses in Python, from data audit to model evaluation and limitations.
